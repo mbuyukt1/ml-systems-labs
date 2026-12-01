@@ -1,0 +1,2 @@
+Python syntax compilation: PASS
+Full end-to-end execution was not performed in the preparation environment because onnx/onnxruntime are not installed and MNIST is not cached.
