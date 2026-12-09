@@ -1,0 +1,7 @@
+scenario,optimizer,scheduler,lr,momentum,epochs,final_train_acc,final_val_acc,best_val_acc,final_val_loss,final_lr
+Adam_None,adam,none,0.001,0.0,10,0.9245,0.9112,0.9112,0.263,0.001
+Adam_StepLR,adam,step,0.001,0.0,10,0.9155,0.9072,0.9078,0.2713,3.1e-05
+Adam_CosineAnnealingLR,adam,cosine,0.001,0.0,10,0.9247,0.9108,0.9116,0.2589,0.0
+Adam_ReduceLROnPlateau,adam,plateau,0.001,0.0,10,0.9267,0.9108,0.913,0.2609,0.0005
+SGD_Momentum_None,sgd,none,0.01,0.9,10,0.9202,0.9016,0.903,0.2846,0.01
+SGD_Momentum_Cosine,sgd,cosine,0.01,0.9,10,0.9217,0.9104,0.9114,0.261,0.0

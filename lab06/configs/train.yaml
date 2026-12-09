@@ -1,0 +1,36 @@
+experiment_name: "lab6_spatial_cnn_fashion_mnist"
+run_name: "step1_baseline_cnn"
+seed: 73681
+
+data:
+  dataset: "FashionMNIST"
+  data_dir: "./data"
+  mean: 0.2860
+  std: 0.3530
+  train_size: 55000
+  val_size: 5000
+  batch_size: 128
+  num_workers: 0
+
+model:
+  name: "SpatialConvolutionalModel"
+  num_classes: 10
+
+training:
+  epochs: 5
+  lr: 0.001
+  optimizer: "adam"
+  momentum: 0.9
+  scheduler: "none"
+  grad_accum_steps: 1
+  resume_from: null
+  stop_after_epoch: null
+  device: "auto"
+
+checkpoint:
+  dir: "./checkpoints"
+  save_every: 1
+
+mlflow:
+  tracking_uri: "sqlite:///mlflow.db"
+  log_artifacts: true

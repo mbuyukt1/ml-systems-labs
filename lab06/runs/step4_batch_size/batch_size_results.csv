@@ -1,0 +1,6 @@
+batch_size,epochs,throughput_samples_per_s,peak_memory_mb,memory_metric,final_train_acc,final_val_acc,final_val_loss,total_train_time_s
+32,5,1518.93,2.542,CPU_tracemalloc_peak_MB,0.9209,0.9058,0.2645,181.048
+64,5,1662.31,2.184,CPU_tracemalloc_peak_MB,0.9138,0.9022,0.2771,165.433
+128,5,1822.68,2.194,CPU_tracemalloc_peak_MB,0.9051,0.9028,0.2798,150.877
+256,5,1586.5,2.216,CPU_tracemalloc_peak_MB,0.8973,0.8926,0.3013,173.337
+512,5,1866.5,2.248,CPU_tracemalloc_peak_MB,0.8875,0.8818,0.3307,147.335
