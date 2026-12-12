@@ -1,0 +1,31 @@
+{
+  "selected_backend": "onednn",
+  "calibration_samples": 500,
+  "calibration_rationale": "Static quantization fixes activation scale and zero-point parameters prior to inference using observed min/max/histogram statistics. A 500-sample subset drawn from the training distribution captures realistic feature magnitudes and class/pattern variety without distortion; unrepresentative or noisy calibration data would mis-estimate clipping bounds, causing either severe activation clipping or unnecessarily wide quantization step sizes.",
+  "results": [
+    {
+      "variant": "fp32_baseline",
+      "backend": "fp32",
+      "calibration_samples": 0,
+      "val_acc": 0.9226,
+      "test_acc": 0.9163,
+      "test_loss": 0.231736,
+      "size_mb": 4.4911,
+      "lat_bs1_ms": 2.09569,
+      "lat_bs128_ms": 1.6281,
+      "throughput_bs128": 614.21
+    },
+    {
+      "variant": "static_quant_int8",
+      "backend": "onednn",
+      "calibration_samples": 500,
+      "val_acc": 0.9198,
+      "test_acc": 0.9172,
+      "test_loss": 0.231316,
+      "size_mb": 1.1522,
+      "lat_bs1_ms": 1.8213,
+      "lat_bs128_ms": 0.52189,
+      "throughput_bs128": 1916.1
+    }
+  ]
+}

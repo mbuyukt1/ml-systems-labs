@@ -1,0 +1,32 @@
+{
+  "selected_backend": "onednn",
+  "supported_engines": [
+    "onednn"
+  ],
+  "results": [
+    {
+      "variant": "fp32_baseline",
+      "backend": "fp32",
+      "dtype": "torch.float32",
+      "val_acc": 0.9226,
+      "test_acc": 0.9163,
+      "test_loss": 0.231736,
+      "size_mb": 4.4911,
+      "lat_bs1_ms": 2.28431,
+      "lat_bs128_ms": 1.75592,
+      "throughput_bs128": 569.5
+    },
+    {
+      "variant": "dynamic_quant_int8",
+      "backend": "onednn",
+      "dtype": "torch.qint8",
+      "val_acc": 0.9216,
+      "test_acc": 0.9163,
+      "test_loss": 0.23209,
+      "size_mb": 2.1936,
+      "lat_bs1_ms": 2.46716,
+      "lat_bs128_ms": 1.59974,
+      "throughput_bs128": 625.1
+    }
+  ]
+}

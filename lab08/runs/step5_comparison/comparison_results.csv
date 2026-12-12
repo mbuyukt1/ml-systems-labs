@@ -1,0 +1,8 @@
+variant,family,quant_mode,test_acc,size_mb,lat_bs1_ms,lat_bs128_ms,throughput_bs128
+baseline,oversized_cnn,fp32,0.9163,4.4905,2.24209,2.41356,414.32
+pruned,oversized_pruned_40pct,fp32,0.8806,4.4904,3.88584,7.0276,142.3
+distilled,student_cnn_kd,fp32,0.9048,0.3364,0.59373,0.13492,7411.66
+dynamic_quant,oversized_cnn,dynamic_int8,0.9163,2.1934,3.59309,1.48392,673.89
+static_quant,oversized_cnn,static_int8,0.9172,1.1519,1.70586,0.47782,2092.82
+pruned_quant,oversized_pruned_40pct,static_int8,0.8796,1.1519,2.00345,0.49592,2016.44
+distilled_quant,student_cnn_kd,static_int8,0.9037,0.0984,0.68735,0.05574,17938.96

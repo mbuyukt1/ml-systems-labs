@@ -1,0 +1,72 @@
+{
+  "weights_source": "fresh_init_seed_73681",
+  "tensor_name": "features.0.weight",
+  "shape": [
+    64,
+    1,
+    3,
+    3
+  ],
+  "results": [
+    {
+      "tensor_name": "features.0.weight",
+      "shape": "[64, 1, 3, 3]",
+      "bits": 8,
+      "qmin": -127,
+      "qmax": 127,
+      "zero_point": 0,
+      "per_tensor_scale": 0.00261358,
+      "per_tensor_mse": "5.50092125e-07",
+      "per_channel_mse": "4.31167990e-07",
+      "mse_ratio_pc_vs_pt": 0.783811,
+      "sample_q_int_vals": [
+        68,
+        110,
+        120,
+        -124,
+        -31,
+        -23
+      ]
+    },
+    {
+      "tensor_name": "features.0.weight",
+      "shape": "[64, 1, 3, 3]",
+      "bits": 4,
+      "qmin": -7,
+      "qmax": 7,
+      "zero_point": 0,
+      "per_tensor_scale": 0.04741778,
+      "per_tensor_mse": "1.82732940e-04",
+      "per_channel_mse": "1.34311398e-04",
+      "mse_ratio_pc_vs_pt": 0.735015,
+      "sample_q_int_vals": [
+        4,
+        6,
+        7,
+        -7,
+        -2,
+        -1
+      ]
+    },
+    {
+      "tensor_name": "features.0.weight",
+      "shape": "[64, 1, 3, 3]",
+      "bits": 2,
+      "qmin": -1,
+      "qmax": 1,
+      "zero_point": 0,
+      "per_tensor_scale": 0.33192447,
+      "per_tensor_mse": "8.85507837e-03",
+      "per_channel_mse": "6.66956278e-03",
+      "mse_ratio_pc_vs_pt": 0.753191,
+      "sample_q_int_vals": [
+        1,
+        1,
+        1,
+        -1,
+        0,
+        0
+      ]
+    }
+  ]
+}

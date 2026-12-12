@@ -1,0 +1,2 @@
+pt_checkpoint_mb,onnx_model_mb,max_abs_diff,within_1e_4,ort_test_acc,pt_bs1_ms,ort_bs1_ms,pt_bs128_ms,ort_bs128_ms
+4.4911,0.0189,7.62939453e-06,True,0.9163,2.86364,1.3868,1.67731,1.06771

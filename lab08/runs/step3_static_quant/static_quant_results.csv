@@ -1,0 +1,3 @@
+variant,backend,calibration_samples,val_acc,test_acc,test_loss,size_mb,lat_bs1_ms,lat_bs128_ms,throughput_bs128
+fp32_baseline,fp32,0,0.9226,0.9163,0.231736,4.4911,2.09569,1.6281,614.21
+static_quant_int8,onednn,500,0.9198,0.9172,0.231316,1.1522,1.8213,0.52189,1916.1
