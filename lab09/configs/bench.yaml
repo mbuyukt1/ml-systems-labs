@@ -1,0 +1,10 @@
+seed: 42
+data_dir: "./data"
+runs_dir: "./runs"
+checkpoints_dir: "./checkpoints"
+
+warmup_runs: 10
+repetitions: 100
+batch_sizes: [1, 2, 4, 8, 16, 32, 64, 128]
+matmul_sizes: [128, 256, 512, 1024, 2048]
+elemwise_n: 16777216  # 2^24 float32 elements (~64 MB per tensor)

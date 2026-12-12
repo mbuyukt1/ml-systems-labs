@@ -1,0 +1,6 @@
+n,median_time_ms,flops_per_sec,gflops_per_sec,arithmetic_intensity_flops_per_byte,classification
+128,0.0307,1.3662e+11,136.622,21.333,transition / cache-to-compute
+256,0.2579,1.3011e+11,130.106,42.667,transition / cache-to-compute
+512,0.9456,2.8388e+11,283.878,85.333,compute-bound
+1024,7.5577,2.8415e+11,284.145,170.667,compute-bound
+2048,69.9576,2.4558e+11,245.575,341.333,compute-bound

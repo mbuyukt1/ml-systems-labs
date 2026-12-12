@@ -1,0 +1,60 @@
+{
+  "system_info": {
+    "os": "Windows-10-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "torch_num_threads": 8
+  },
+  "published_cpu_peak_note": "Fill in exact vendor-published theoretical peak GFLOP/s and peak memory bandwidth (GB/s) for your specific CPU model to compare achieved vs. published peak directly.",
+  "matmul_results": [
+    {
+      "n": 128,
+      "median_time_ms": 0.0307,
+      "flops_per_sec": "1.3662e+11",
+      "gflops_per_sec": 136.622,
+      "arithmetic_intensity_flops_per_byte": 21.333,
+      "classification": "transition / cache-to-compute"
+    },
+    {
+      "n": 256,
+      "median_time_ms": 0.2579,
+      "flops_per_sec": "1.3011e+11",
+      "gflops_per_sec": 130.106,
+      "arithmetic_intensity_flops_per_byte": 42.667,
+      "classification": "transition / cache-to-compute"
+    },
+    {
+      "n": 512,
+      "median_time_ms": 0.9456,
+      "flops_per_sec": "2.8388e+11",
+      "gflops_per_sec": 283.878,
+      "arithmetic_intensity_flops_per_byte": 85.333,
+      "classification": "compute-bound"
+    },
+    {
+      "n": 1024,
+      "median_time_ms": 7.5577,
+      "flops_per_sec": "2.8415e+11",
+      "gflops_per_sec": 284.145,
+      "arithmetic_intensity_flops_per_byte": 170.667,
+      "classification": "compute-bound"
+    },
+    {
+      "n": 2048,
+      "median_time_ms": 69.9576,
+      "flops_per_sec": "2.4558e+11",
+      "gflops_per_sec": 245.575,
+      "arithmetic_intensity_flops_per_byte": 341.333,
+      "classification": "compute-bound"
+    }
+  ],
+  "elementwise_add_result": {
+    "num_elements": 16777216,
+    "tensor_bytes_per_array": 67108864,
+    "median_time_ms": 7.61045,
+    "bytes_per_sec": "2.6454e+10",
+    "gb_per_sec": 26.454,
+    "achieved_gflops_per_sec": 2.2045,
+    "arithmetic_intensity_flops_per_byte": 0.08333,
+    "classification": "memory-bound"
+  }
+}
