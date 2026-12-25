@@ -25,6 +25,7 @@ ml-systems-labs/
 ├── lab07/  # Compression: Pruning and Distillation
 ├── lab08/  # Quantization and Export
 ├── lab09/  # Benchmarking and Acceleration Concepts
+├── lab10/ # Deployment, Load Testing, CI/CD, and Drift Monitoring
 └── project/ # Individual Project Deliverables
 
 
@@ -133,6 +134,16 @@ Ch. 11, 12, 18
 Pre-measurement protocol, p50/p95/p99 latency, batch & thread scaling, roofline, CodeCarbon, PyTorch vs. ONNX
 
 In Progress
+
+Lab 10
+
+Deployment, Load Testing, CI/CD, and Drift Monitoring
+
+Ch. 15, 16, 17, 19
+
+FastAPI service (/health, /predict, 400 validation, logs/requests.jsonl), 8 pytest tests (regression accuracy 0.9130 vs. threshold 0.8910), Locust load tests (1, 10, 50, 100 users), GitHub Actions CI, and drift monitoring (KS + PSI)
+
+Completed
 
 Execution Guide
 
