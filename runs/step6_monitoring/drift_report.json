@@ -1,0 +1,64 @@
+{
+  "requests_logged_count": 10498,
+  "request_log_path": "logs\\requests.jsonl",
+  "drift_alerts_log_path": "logs\\drift_alerts.jsonl",
+  "scenarios": {
+    "no_drift_baseline": {
+      "time": "2026-12-25T22:35:23.332825+00:00",
+      "scenario": "no_drift_baseline",
+      "samples": 256,
+      "ks_stat": 0.03825,
+      "ks_p_value": 0.8800323009490967,
+      "psi": 0.0101,
+      "alert": false,
+      "threshold_rule": "p < 0.01 OR PSI > 0.2"
+    },
+    "shifted_drift_simulation": {
+      "time": "2026-12-25T22:35:23.336941+00:00",
+      "scenario": "shifted_drift_simulation",
+      "samples": 256,
+      "ks_stat": 0.84675,
+      "ks_p_value": 3.116967548303454e-176,
+      "psi": 8.37907,
+      "alert": true,
+      "threshold_rule": "p < 0.01 OR PSI > 0.2"
+    }
+  },
+  "retraining_policy": {
+    "rule": "drift alert for 3 consecutive days OR accuracy drop > 5%",
+    "example_3_day_drift": {
+      "retrain_triggered": true,
+      "drift_trigger": true,
+      "accuracy_trigger": false,
+      "max_consecutive_drift_days": 3,
+      "baseline_accuracy": 0.911,
+      "current_accuracy": 0.905,
+      "accuracy_drop": 0.006,
+      "reasons": [
+        "Drift alert for 3 consecutive days (>= 3)"
+      ]
+    },
+    "example_accuracy_drop": {
+      "retrain_triggered": true,
+      "drift_trigger": false,
+      "accuracy_trigger": true,
+      "max_consecutive_drift_days": 1,
+      "baseline_accuracy": 0.911,
+      "current_accuracy": 0.84,
+      "accuracy_drop": 0.071,
+      "reasons": [
+        "Accuracy drop 0.0710 (> 0.05)"
+      ]
+    }
+  },
+  "hidden_technical_debt": [
+    {
+      "source": "Training-Serving Skew & Preprocessing Drift",
+      "description": "Normalization constants, input scaling assumptions, or dependency versions can diverge between offline training/Lab 8 scripts and online FastAPI serving, silently degrading predictions without HTTP 5xx errors."
+    },
+    {
+      "source": "Delayed Ground-Truth Labels & Unmonitored CPU Contention",
+      "description": "Production labels rarely arrive immediately, so drift proxies (KS/PSI) must substitute for accuracy; meanwhile thread contention, cache pressure, and background load can inflate tail latency unless tracked alongside request logs."
+    }
+  ]
+}
