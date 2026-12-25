@@ -1,0 +1,2 @@
+num_elements,tensor_bytes_per_array,median_time_ms,bytes_per_sec,gb_per_sec,achieved_gflops_per_sec,arithmetic_intensity_flops_per_byte,classification
+16777216,67108864,7.61045,2.6454e+10,26.454,2.2045,0.08333,memory-bound

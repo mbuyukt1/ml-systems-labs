@@ -1,0 +1,3 @@
+variant,backend,dtype,val_acc,test_acc,test_loss,size_mb,lat_bs1_ms,lat_bs128_ms,throughput_bs128
+fp32_baseline,fp32,torch.float32,0.9226,0.9163,0.231736,4.4911,2.28431,1.75592,569.5
+dynamic_quant_int8,onednn,torch.qint8,0.9216,0.9163,0.23209,2.1936,2.46716,1.59974,625.1

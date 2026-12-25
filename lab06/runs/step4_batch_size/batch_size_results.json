@@ -1,0 +1,57 @@
+[
+  {
+    "batch_size": 32,
+    "epochs": 5,
+    "throughput_samples_per_s": 1518.93,
+    "peak_memory_mb": 2.542,
+    "memory_metric": "CPU_tracemalloc_peak_MB",
+    "final_train_acc": 0.9209,
+    "final_val_acc": 0.9058,
+    "final_val_loss": 0.2645,
+    "total_train_time_s": 181.048
+  },
+  {
+    "batch_size": 64,
+    "epochs": 5,
+    "throughput_samples_per_s": 1662.31,
+    "peak_memory_mb": 2.184,
+    "memory_metric": "CPU_tracemalloc_peak_MB",
+    "final_train_acc": 0.9138,
+    "final_val_acc": 0.9022,
+    "final_val_loss": 0.2771,
+    "total_train_time_s": 165.433
+  },
+  {
+    "batch_size": 128,
+    "epochs": 5,
+    "throughput_samples_per_s": 1822.68,
+    "peak_memory_mb": 2.194,
+    "memory_metric": "CPU_tracemalloc_peak_MB",
+    "final_train_acc": 0.9051,
+    "final_val_acc": 0.9028,
+    "final_val_loss": 0.2798,
+    "total_train_time_s": 150.877
+  },
+  {
+    "batch_size": 256,
+    "epochs": 5,
+    "throughput_samples_per_s": 1586.5,
+    "peak_memory_mb": 2.216,
+    "memory_metric": "CPU_tracemalloc_peak_MB",
+    "final_train_acc": 0.8973,
+    "final_val_acc": 0.8926,
+    "final_val_loss": 0.3013,
+    "total_train_time_s": 173.337
+  },
+  {
+    "batch_size": 512,
+    "epochs": 5,
+    "throughput_samples_per_s": 1866.5,
+    "peak_memory_mb": 2.248,
+    "memory_metric": "CPU_tracemalloc_peak_MB",
+    "final_train_acc": 0.8875,
+    "final_val_acc": 0.8818,
+    "final_val_loss": 0.3307,
+    "total_train_time_s": 147.335
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "protocol": {
+    "seed": 42,
+    "warmup_runs": 10,
+    "repetitions_per_block": 100,
+    "blocks": 3,
+    "batch_size": 1
+  },
+  "pytorch_cpu": {
+    "p50_ms": 0.74375,
+    "p95_ms": 1.72479,
+    "p99_ms": 3.17642,
+    "mean_ms": 0.95708,
+    "std_ms": 0.83645,
+    "iqr_ms": 0.15212,
+    "throughput_samples_per_sec": 1044.85,
+    "block_means_ms": [
+      0.91406,
+      1.15903,
+      0.79814
+    ],
+    "run_to_run_block_std_ms": 0.15044
+  },
+  "onnx_runtime_cpu": {
+    "p50_ms": 0.12425,
+    "p95_ms": 0.14394,
+    "p99_ms": 0.17013,
+    "mean_ms": 0.12736,
+    "std_ms": 0.01032,
+    "iqr_ms": 0.0061,
+    "throughput_samples_per_sec": 7851.7,
+    "block_means_ms": [
+      0.12425,
+      0.12774,
+      0.13009
+    ],
+    "run_to_run_block_std_ms": 0.0024
+  },
+  "comparison": {
+    "abs_diff_mean_ms": 0.82972,
+    "abs_diff_p50_ms": 0.6195,
+    "max_single_runtime_std_ms": 0.83645,
+    "combined_uncertainty_ms": 0.15802,
+    "exceeds_run_to_run_variation": false
+  }
+}

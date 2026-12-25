@@ -1,0 +1,93 @@
+{
+  "backend": "onednn",
+  "results": [
+    {
+      "variant": "baseline",
+      "family": "oversized_cnn",
+      "quant_mode": "fp32",
+      "test_acc": 0.9163,
+      "size_mb": 4.4905,
+      "lat_bs1_ms": 2.24209,
+      "lat_bs128_ms": 2.41356,
+      "throughput_bs128": 414.32
+    },
+    {
+      "variant": "pruned",
+      "family": "oversized_pruned_40pct",
+      "quant_mode": "fp32",
+      "test_acc": 0.8806,
+      "size_mb": 4.4904,
+      "lat_bs1_ms": 3.88584,
+      "lat_bs128_ms": 7.0276,
+      "throughput_bs128": 142.3
+    },
+    {
+      "variant": "distilled",
+      "family": "student_cnn_kd",
+      "quant_mode": "fp32",
+      "test_acc": 0.9048,
+      "size_mb": 0.3364,
+      "lat_bs1_ms": 0.59373,
+      "lat_bs128_ms": 0.13492,
+      "throughput_bs128": 7411.66
+    },
+    {
+      "variant": "dynamic_quant",
+      "family": "oversized_cnn",
+      "quant_mode": "dynamic_int8",
+      "test_acc": 0.9163,
+      "size_mb": 2.1934,
+      "lat_bs1_ms": 3.59309,
+      "lat_bs128_ms": 1.48392,
+      "throughput_bs128": 673.89
+    },
+    {
+      "variant": "static_quant",
+      "family": "oversized_cnn",
+      "quant_mode": "static_int8",
+      "test_acc": 0.9172,
+      "size_mb": 1.1519,
+      "lat_bs1_ms": 1.70586,
+      "lat_bs128_ms": 0.47782,
+      "throughput_bs128": 2092.82
+    },
+    {
+      "variant": "pruned_quant",
+      "family": "oversized_pruned_40pct",
+      "quant_mode": "static_int8",
+      "test_acc": 0.8796,
+      "size_mb": 1.1519,
+      "lat_bs1_ms": 2.00345,
+      "lat_bs128_ms": 0.49592,
+      "throughput_bs128": 2016.44
+    },
+    {
+      "variant": "distilled_quant",
+      "family": "student_cnn_kd",
+      "quant_mode": "static_int8",
+      "test_acc": 0.9037,
+      "size_mb": 0.0984,
+      "lat_bs1_ms": 0.68735,
+      "lat_bs128_ms": 0.05574,
+      "throughput_bs128": 17938.96
+    }
+  ],
+  "deployment_recommendations": {
+    "cloud": {
+      "recommended_variant": "static_quant or baseline (with ONNX Runtime)",
+      "rationale": "High batch throughput and accuracy matter most; static INT8 or ONNX Runtime accelerates batch inference while keeping accuracy high."
+    },
+    "edge": {
+      "recommended_variant": "static_quant or distilled_quant",
+      "rationale": "Balances low latency, compact footprint, and strong accuracy on resource-constrained edge processors."
+    },
+    "mobile": {
+      "recommended_variant": "distilled_quant",
+      "rationale": "Compact StudentCNN architecture (~100k params) combined with INT8 quantization minimizes memory and battery overhead on mobile devices."
+    },
+    "tinyml": {
+      "recommended_variant": "distilled_quant",
+      "rationale": "Strict KB/MB SRAM and flash limits favor the smallest parameter footprint paired with integer quantization."
+    }
+  }
+}

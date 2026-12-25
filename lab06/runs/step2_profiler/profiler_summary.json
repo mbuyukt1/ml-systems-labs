@@ -1,0 +1,17 @@
+{
+  "device": "cpu",
+  "batch_size": 128,
+  "num_workers": 0,
+  "durations_ms": {
+    "data_loading": 16.458,
+    "forward_pass": 173.615,
+    "backward_pass": 179.255,
+    "optimizer_step": 20.126
+  },
+  "share_percent": {
+    "data_loading": 4.23,
+    "forward_pass": 44.58,
+    "backward_pass": 46.03,
+    "optimizer_step": 5.17
+  }
+}

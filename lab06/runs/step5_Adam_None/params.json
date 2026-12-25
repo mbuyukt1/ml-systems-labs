@@ -1,0 +1,12 @@
+{
+  "seed": 73681,
+  "model": "SpatialConvolutionalModel",
+  "batch_size": 128,
+  "num_workers": 0,
+  "lr": 0.001,
+  "optimizer": "adam",
+  "scheduler": "none",
+  "grad_accum_steps": 1,
+  "epochs": 10,
+  "device": "cpu"
+}

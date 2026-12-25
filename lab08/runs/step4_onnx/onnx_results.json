@@ -1,0 +1,35 @@
+{
+  "onnx_path": "checkpoints\\oversized_baseline.onnx",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "pt_checkpoint_mb": 4.4911,
+  "onnx_model_mb": 0.0189,
+  "max_abs_diff_vs_pytorch": 7.62939453125e-06,
+  "within_1e_4_tolerance": true,
+  "ort_test_acc": 0.9163,
+  "pytorch_latency_bs1": {
+    "batch_size": 1,
+    "ms_per_batch": 2.8636,
+    "ms_per_sample": 2.86364,
+    "samples_per_sec": 349.21
+  },
+  "pytorch_latency_bs128": {
+    "batch_size": 128,
+    "ms_per_batch": 214.696,
+    "ms_per_sample": 1.67731,
+    "samples_per_sec": 596.19
+  },
+  "onnxruntime_latency_bs1": {
+    "batch_size": 1,
+    "ms_per_batch": 1.3868,
+    "ms_per_sample": 1.3868,
+    "samples_per_sec": 721.09
+  },
+  "onnxruntime_latency_bs128": {
+    "batch_size": 128,
+    "ms_per_batch": 136.667,
+    "ms_per_sample": 1.06771,
+    "samples_per_sec": 936.58
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "max_cpu_threads_detected": 12,
+  "baseline_1_thread_mean_ms": 0.64589,
+  "results": [
+    {
+      "threads": 1,
+      "label": "1",
+      "mean_latency_ms": 0.64589,
+      "p50_latency_ms": 0.63545,
+      "throughput_samples_per_sec": 1548.25,
+      "actual_speedup": 1.0,
+      "ideal_linear_speedup": 1.0,
+      "parallel_efficiency_pct": 100.0
+    },
+    {
+      "threads": 2,
+      "label": "2",
+      "mean_latency_ms": 0.52145,
+      "p50_latency_ms": 0.527,
+      "throughput_samples_per_sec": 1917.72,
+      "actual_speedup": 1.2386,
+      "ideal_linear_speedup": 2.0,
+      "parallel_efficiency_pct": 61.93
+    },
+    {
+      "threads": 4,
+      "label": "4",
+      "mean_latency_ms": 0.30743,
+      "p50_latency_ms": 0.28405,
+      "throughput_samples_per_sec": 3252.8,
+      "actual_speedup": 2.101,
+      "ideal_linear_speedup": 4.0,
+      "parallel_efficiency_pct": 52.52
+    },
+    {
+      "threads": 8,
+      "label": "8",
+      "mean_latency_ms": 0.24449,
+      "p50_latency_ms": 0.2354,
+      "throughput_samples_per_sec": 4090.16,
+      "actual_speedup": 2.6418,
+      "ideal_linear_speedup": 8.0,
+      "parallel_efficiency_pct": 33.02
+    },
+    {
+      "threads": 12,
+      "label": "12 (max)",
+      "mean_latency_ms": 0.33204,
+      "p50_latency_ms": 0.29835,
+      "throughput_samples_per_sec": 3011.68,
+      "actual_speedup": 1.9452,
+      "ideal_linear_speedup": 12.0,
+      "parallel_efficiency_pct": 16.21
+    }
+  ]
+}

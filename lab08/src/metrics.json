@@ -1,0 +1,59 @@
+{
+  "project": "Turkish Cuisine Recognition: Classifying Traditional Dishes with a Lightweight CNN",
+  "student": {
+    "name": "Miray Büyüktepe",
+    "student_id": "73681",
+    "course": "Machine Learning / AI Systems"
+  },
+  "dataset": {
+    "name": "yunusserhat/Turkish Foods-25",
+    "num_classes": 25,
+    "approximate_images": 11461,
+    "seed": 73681,
+    "splits": [
+      "train",
+      "val",
+      "test"
+    ],
+    "normalization_stats_computed_on": "train_split_only"
+  },
+  "model": {
+    "architecture": "Compact Lightweight CNN (depthwise-separable / efficient conv blocks)",
+    "baseline_precision": "FP32",
+    "quantized_precision": "INT8"
+  },
+  "constraints": {
+    "max_model_size_mb": 5,
+    "max_single_sample_cpu_latency_ms": 50,
+    "latency_percentiles": [
+      "p50",
+      "p95"
+    ]
+  },
+  "baseline_fp32": {
+    "top1_test_accuracy": null,
+    "per_class_precision": null,
+    "per_class_recall": null,
+    "confusion_matrix": null,
+    "model_size_mb": null,
+    "single_sample_cpu_latency_ms": {
+      "p50": null,
+      "p95": null
+    }
+  },
+  "quantized_int8": {
+    "top1_test_accuracy": null,
+    "delta_accuracy": null,
+    "model_size_mb": null,
+    "single_sample_cpu_latency_ms": {
+      "p50": null,
+      "p95": null
+    }
+  },
+  "runtime_environment": {
+    "cpu_architecture": null,
+    "thread_count": null,
+    "python_version": null,
+    "pytorch_version": null
+  }
+}

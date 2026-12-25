@@ -1,0 +1,40 @@
+{
+  "results": [
+    {
+      "num_workers": 0,
+      "epoch_time_s": 16.7076,
+      "throughput_samples_per_s": 3291.91,
+      "samples": 55000
+    },
+    {
+      "num_workers": 1,
+      "epoch_time_s": 16.7224,
+      "throughput_samples_per_s": 3288.99,
+      "samples": 55000
+    },
+    {
+      "num_workers": 2,
+      "epoch_time_s": 19.0609,
+      "throughput_samples_per_s": 2885.49,
+      "samples": 55000
+    },
+    {
+      "num_workers": 4,
+      "epoch_time_s": 29.8098,
+      "throughput_samples_per_s": 1845.03,
+      "samples": 55000
+    },
+    {
+      "num_workers": 8,
+      "epoch_time_s": 50.8172,
+      "throughput_samples_per_s": 1082.31,
+      "samples": 55000
+    }
+  ],
+  "best": {
+    "num_workers": 0,
+    "epoch_time_s": 16.7076,
+    "throughput_samples_per_s": 3291.91,
+    "samples": 55000
+  }
+}

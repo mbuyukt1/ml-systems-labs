@@ -1,0 +1,20 @@
+{
+  "codecarbon_available": true,
+  "one_training_run": {
+    "epochs": 1,
+    "emissions_kg_co2eq": 0.00016038561180124218,
+    "energy_kwh": 0.0002724865983711216
+  },
+  "one_inference_run": {
+    "batches_evaluated": 40,
+    "samples_evaluated": 10000,
+    "emissions_kg_co2eq": 1.9794973931378244e-05,
+    "energy_kwh": 3.363060470842379e-05
+  },
+  "why_these_are_estimates": [
+    "CodeCarbon relies on software/TDP/utilization estimation when dedicated hardware power counters are unavailable on the host system.",
+    "Carbon emissions (kg CO2eq) use regional or fallback grid carbon intensity averages rather than real-time marginal grid mix.",
+    "Short benchmark windows (especially fast CPU inference runs) have lower measurement resolution and share CPU/OS power with background processes.",
+    "Operational estimates exclude embodied hardware manufacturing emissions and cooling/datacenter overhead unless explicitly modeled."
+  ]
+}
