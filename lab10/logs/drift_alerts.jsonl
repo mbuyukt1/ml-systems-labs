@@ -1,0 +1,1 @@
+{"time": "2026-12-25T22:35:23.336941+00:00", "scenario": "shifted_drift_simulation", "samples": 256, "ks_stat": 0.84675, "ks_p_value": 3.116967548303454e-176, "psi": 8.37907, "alert": true, "threshold_rule": "p < 0.01 OR PSI > 0.2"}

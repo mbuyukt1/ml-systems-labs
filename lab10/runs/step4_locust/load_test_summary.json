@@ -1,0 +1,38 @@
+[
+  {
+    "concurrency": 1,
+    "requests": 327,
+    "failures": 0,
+    "rps": 22.77,
+    "p50_ms": 5.0,
+    "p95_ms": 6.0,
+    "p99_ms": 9.0
+  },
+  {
+    "concurrency": 10,
+    "requests": 2773,
+    "failures": 0,
+    "rps": 188.91,
+    "p50_ms": 17.0,
+    "p95_ms": 34.0,
+    "p99_ms": 44.0
+  },
+  {
+    "concurrency": 50,
+    "requests": 3987,
+    "failures": 0,
+    "rps": 272.42,
+    "p50_ms": 140.0,
+    "p95_ms": 220.0,
+    "p99_ms": 260.0
+  },
+  {
+    "concurrency": 100,
+    "requests": 3622,
+    "failures": 0,
+    "rps": 248.97,
+    "p50_ms": 350.0,
+    "p95_ms": 460.0,
+    "p99_ms": 850.0
+  }
+]
