@@ -1,0 +1,41 @@
+{
+  "fp32_clean_accuracy": 0.564,
+  "int8_quant_accuracy": 0.565,
+  "num_flips_per_trial": 32,
+  "trials_per_bit": 3,
+  "most_harmful_bit": "7",
+  "per_bit": {
+    "0": {
+      "mean_accuracy": 0.5653333333333332,
+      "accuracy_drop_vs_quant": -0.0003333333333332966
+    },
+    "1": {
+      "mean_accuracy": 0.565,
+      "accuracy_drop_vs_quant": 0.0
+    },
+    "2": {
+      "mean_accuracy": 0.5670000000000001,
+      "accuracy_drop_vs_quant": -0.002000000000000113
+    },
+    "3": {
+      "mean_accuracy": 0.5706666666666665,
+      "accuracy_drop_vs_quant": -0.005666666666666598
+    },
+    "4": {
+      "mean_accuracy": 0.5696666666666667,
+      "accuracy_drop_vs_quant": -0.004666666666666708
+    },
+    "5": {
+      "mean_accuracy": 0.574,
+      "accuracy_drop_vs_quant": -0.009000000000000008
+    },
+    "6": {
+      "mean_accuracy": 0.564,
+      "accuracy_drop_vs_quant": 0.0010000000000000009
+    },
+    "7": {
+      "mean_accuracy": 0.403,
+      "accuracy_drop_vs_quant": 0.16199999999999992
+    }
+  }
+}
