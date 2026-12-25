@@ -1,0 +1,20 @@
+seed: 42
+device: cpu
+checkpoint_path: ../lab10/checkpoints/fashion_cnn_fp32.pt
+num_eval_samples: 1000
+batch_size: 128
+
+corruptions:
+  noise_sigma: [0.0, 0.05, 0.1, 0.2]
+  blur_radius: [0, 1, 2]
+  brightness_factor: [0.5, 0.75, 1.0, 1.25, 1.5]
+
+fgsm:
+  epsilons: [0.01, 0.02, 0.05, 0.1]
+  train_eps: 0.03
+  clean_ratio: 0.5
+  epochs: 1
+
+fairness:
+  sensitive_attrs: ["sex", "race"]
+  mitigation: "reweighting"
