@@ -15,5 +15,8 @@ def test_compute_group_metrics_basic():
     groups = np.array(["A", "A", "A", "B", "B", "B"])
     metrics = compute_group_metrics(y_true, y_pred, groups)
     assert "A" in metrics and "B" in metrics
-    assert 0.0 <= metrics["A"]["selection_rate"] <= 1.0
-    assert 0.0 <= metrics["B"]["selection_rate"] <= 1.0
+    for group in ("A", "B"):
+        g = metrics[group]
+        assert g["count"] == 3
+        for key in ("accuracy", "positive_rate", "tpr", "fpr"):
+            assert 0.0 <= g[key] <= 1.0

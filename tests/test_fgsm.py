@@ -24,7 +24,8 @@ def test_fgsm_attack_linf_bound():
     model = _TinyNet()
     x = torch.rand(4, 1, 28, 28)
     y = torch.tensor([0, 1, 2, 3])
-    eps = 0.1
-    adv = fgsm_attack(model, x, y, eps=eps)
+    epsilon = 0.1
+    adv = fgsm_attack(model, x, y, epsilon=epsilon)
     assert adv.shape == x.shape
-    assert torch.max(torch.abs(adv - x)).item() <= eps + 1e-6
+    assert torch.isfinite(adv).all()
+    assert torch.max(torch.abs(adv - x)).item() <= epsilon + 1e-6

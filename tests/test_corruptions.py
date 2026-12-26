@@ -6,14 +6,24 @@ ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
-from src.corruptions import apply_corruption
+from src.corruptions import (
+    add_gaussian_noise,
+    adjust_brightness,
+    apply_box_blur,
+)
 
 
-def test_apply_corruption_shapes_and_range():
+def _assert_valid_tensor(out: torch.Tensor, expected_shape: tuple[int, ...]) -> None:
+    assert out.shape == expected_shape
+    assert torch.isfinite(out).all()
+    assert float(out.min()) >= 0.0
+    assert float(out.max()) <= 1.0
+
+
+def test_corruptions_shapes_and_range():
     x = torch.rand(2, 1, 28, 28)
-    for name in ("clean", "noise_0.2", "blur_2", "bright_0.5", "bright_1.5"):
-        out = apply_corruption(x, name)
-        assert out.shape == x.shape
-        assert torch.isfinite(out).all()
-        assert float(out.min()) >= 0.0
-        assert float(out.max()) <= 1.0
+
+    _assert_valid_tensor(add_gaussian_noise(x, sigma=0.2), x.shape)
+    _assert_valid_tensor(apply_box_blur(x, radius=2), x.shape)
+    _assert_valid_tensor(adjust_brightness(x, factor=0.5), x.shape)
+    _assert_valid_tensor(adjust_brightness(x, factor=1.5), x.shape)
